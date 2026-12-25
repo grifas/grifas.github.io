@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taupi · Confidentialité et assistance</title>
+<style>
+/* VOICE: calme, rassurant, comme la dernière page d'un album jeunesse.
+   IDEA: une coupe de terrain — le ciel, l'herbe, puis la terre où l'on lit.
+   PICTURE: coupe de sol en SVG avec la galerie d'une taupe qui descend.
+   COLOUR and TYPE: crème, brun terre, vert prairie ; Fredoka pour les titres, Nunito pour le texte.
+   LAYOUT: bandeau illustré, puis une colonne de lecture, FR puis EN. */
+:root{color-scheme:light dark;--bg:light-dark(#fbf4e6,#1d1611);--ink:light-dark(#3a2a1e,#f1e6d4);--terre:light-dark(#8a5a3b,#c99872);--herbe:light-dark(#6f9a4a,#87b45f);--carte:light-dark(#fffaf0,#2a2018);--trait:light-dark(#e6d6bb,#4a3a2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--terre);font-weight:700}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.tete{background:light-dark(#cfe7f2,#22313a);padding:0;position:relative;overflow:hidden}
+.tete .txt{position:relative;z-index:1;padding:clamp(28px,5vw,56px) max(5vw,16px) 0;max-width:1240px;margin:0 auto}
+.tete h1{font-size:clamp(34px,6vw,52px);color:light-dark(#2d4a5a,#e9f2f6)}
+.tete p{margin:.4em 0 0;font-size:18px;color:light-dark(#3d5c6b,#b9ccd6)}
+.coupe{display:block;width:100%;height:clamp(160px,26vw,260px);margin-top:-10px}
+.langues{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.langues a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--carte);border:2px solid var(--ink);text-decoration:none;color:var(--ink)}
+</style>
+<header class="tete">
+  <div class="txt">
+    <h1>Taupi</h1>
+    <p>Confidentialité et assistance · Privacy and support</p>
+    <nav class="langues"><a href="#fr">Français</a><a href="#en">English</a></nav>
+  </div>
+  <svg class="coupe" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 70 Q300 50 600 68 T1200 62 V260 H0Z" fill="#6f9a4a"/>
+    <path d="M0 92 Q300 74 600 90 T1200 84 V260 H0Z" fill="#8a5a3b"/>
+    <path d="M0 160 Q300 146 600 162 T1200 156 V260 H0Z" fill="#74482e"/>
+    <path d="M0 220 Q300 208 600 222 T1200 216 V260 H0Z" fill="#5d3824"/>
+    <g fill="#c9a27e" opacity=".55"><circle cx="140" cy="130" r="7"/><circle cx="420" cy="196" r="9"/><circle cx="1010" cy="128" r="6"/><circle cx="860" cy="236" r="8"/><circle cx="260" cy="238" r="5"/></g>
+    <path d="M760 88 C760 130 700 140 690 180 S720 230 700 252" fill="none" stroke="#3e2617" stroke-width="26" stroke-linecap="round"/>
+    <g transform="translate(700 250)"><ellipse rx="26" ry="20" fill="#4a3b36"/><ellipse cx="0" cy="12" rx="9" ry="7" fill="#e7a3a0"/><circle cx="-8" cy="2" r="3" fill="#1b1311"/><circle cx="8" cy="2" r="3" fill="#1b1311"/></g>
+    <g fill="#f6d36b"><circle cx="1080" cy="34" r="20"/></g>
+  </svg>
+</header>
+
+<style>
+.lire{max-width:720px;margin:0 auto}
+.lire section{background:var(--carte);border:2px solid var(--trait);border-radius:22px;padding:clamp(20px,4vw,36px);margin-bottom:28px}
+.lire h2{font-size:32px;margin-bottom:.5em}
+.lire h3{font-size:21px;margin:1.3em 0 .3em}
+.lire p{margin:.3em 0}
+.mail{display:inline-block;font-size:19px;margin-top:.2em;overflow-wrap:anywhere}
+.date{color:color-mix(in srgb,var(--ink) 65%,transparent);font-size:15px;margin-top:1.4em}
+</style>
+<main class="band lire">
+  <section id="fr" lang="fr">
+    <h2>Confidentialité</h2>
+    <p><strong>Taupi ne collecte aucune donnée personnelle.</strong></p>
+    <h3>Ta partie</h3>
+    <p>Elle est enregistrée sur ton appareil et, si iCloud est activé, dans ton espace iCloud privé, pour la retrouver sur tes autres appareils. Personne d'autre que toi, ni le développeur, ne peut y accéder.</p>
+    <h3>Pas de publicité, pas de pistage, pas de statistiques</h3>
+    <p>Taupi ne contient aucun outil d'analyse ni service tiers, et ne se connecte à rien d'autre qu'iCloud et l'App Store.</p>
+    <h3>Les achats</h3>
+    <p>Le jeu complet s'achète par l'App Store. Taupi ne voit jamais tes informations de paiement.</p>
+    <h3>Les retours</h3>
+    <p>Les retours envoyés depuis les réglages partent par e-mail, avec seulement ce que tu choisis d'y joindre (version, appareil, avancée dans le jeu). Ils servent uniquement à améliorer le jeu et ne sont jamais partagés.</p>
+    <h3>Les enfants</h3>
+    <p>Taupi convient à tous les âges et ne demande aucune information à personne.</p>
+
+    <h2 style="margin-top:1.4em">Assistance</h2>
+    <p>Un bug, une question, une idée ? Le plus simple : <strong>Réglages → Envoyer un retour</strong> dans le jeu. Ou écris directement à :</p>
+    <a class="mail" href="mailto:grifas.apps@gmail.com">grifas.apps@gmail.com</a>
+    <h3>Retrouver sa partie sur un autre appareil</h3>
+    <p>Connecte-toi au même compte iCloud et laisse Taupi activé dans les réglages iCloud de l'appareil. La partie se synchronise quand la taupe est en surface.</p>
+    <h3>Récupérer le jeu complet</h3>
+    <p>Réglages → Restaurer les achats, avec le même identifiant Apple. Le partage familial fonctionne aussi.</p>
+    <p class="date">Mise à jour : 6 décembre 2026</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>Privacy</h2>
+    <p><strong>Taupi doesn't collect any personal data.</strong></p>
+    <h3>Your game</h3>
+    <p>It's saved on your device and, if iCloud is on, in your private iCloud space so you can pick it up on your other devices. Nobody but you, not even the developer, can access it.</p>
+    <h3>No ads, no tracking, no analytics</h3>
+    <p>Taupi contains no analytics tools or third-party services, and connects to nothing but iCloud and the App Store.</p>
+    <h3>Purchases</h3>
+    <p>The full game is bought through the App Store. Taupi never sees your payment details.</p>
+    <h3>Feedback</h3>
+    <p>Feedback sent from Settings goes out by email, with only what you choose to attach (version, device, progress in the game). It's used only to improve the game and is never shared.</p>
+    <h3>Children</h3>
+    <p>Taupi is suitable for all ages and asks no one for any information.</p>
+
+    <h2 style="margin-top:1.4em">Support</h2>
+    <p>A bug, a question, an idea? The easiest way: <strong>Settings → Send Feedback</strong> in the game. Or write directly to:</p>
+    <a class="mail" href="mailto:grifas.apps@gmail.com">grifas.apps@gmail.com</a>
+    <h3>Continue on another device</h3>
+    <p>Sign in to the same iCloud account and keep Taupi turned on in the device's iCloud settings. Your game syncs when the mole is on the surface.</p>
+    <h3>Restore the full game</h3>
+    <p>Settings → Restore Purchases, with the same Apple Account. Family Sharing works too.</p>
+    <p class="date">Updated December 6, 2026</p>
+  </section>
+</main>
+</body>
+</html>

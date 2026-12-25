@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité Petit Tirage</title>
+<style>
+  /* Une colonne de lecture, façon fiche glissée dans un album : en-tête manuscrit, sections numérotées par le sujet. */
+  :root {
+    --lin: #FAF6F1; --taupe: #3E3A36; --secondaire: #6B645D; --sauge: #567255; --tirage: #FFFFFF; --filet: #E8DCCB;
+    --display: "Fraunces", Georgia, "Times New Roman", serif;
+    --texte: "Nunito Sans", -apple-system, system-ui, sans-serif;
+    --main: "Caveat", "Noteworthy", "Comic Sans MS", cursive;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --lin: #1B1917; --taupe: #EDE6DC; --secondaire: #B8AFA4; --sauge: #93B290; --tirage: #2C2926; --filet: #3A342E; color-scheme: dark; }
+  }
+  :root[data-theme="dark"] { --lin: #1B1917; --taupe: #EDE6DC; --secondaire: #B8AFA4; --sauge: #93B290; --tirage: #2C2926; --filet: #3A342E; color-scheme: dark; }
+
+  body { margin: 0; background: var(--lin); color: var(--taupe); font: 17px/1.65 var(--texte); }
+  main {
+    max-width: 680px; margin: 0 auto;
+    padding-block: 48px 72px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: flex; flex-direction: column; gap: 28px;
+  }
+  header { display: flex; flex-direction: column; gap: 6px; }
+  .marque { font: italic 400 40px/1.1 var(--display); text-wrap: balance; margin: 0; }
+  .marque span { font: 700 46px/1 var(--main); color: var(--sauge); font-style: normal; }
+  .maj { font-size: 14px; color: var(--secondaire); margin: 0; }
+  .promesse {
+    background: var(--tirage); padding: 18px 20px 14px; border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.10); transform: rotate(-0.8deg);
+    font: 700 26px/1.25 var(--main); color: var(--taupe); margin: 4px 0;
+  }
+  section { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--filet); padding-top: 18px; }
+  h2 { font: italic 400 24px/1.25 var(--display); margin: 0; text-wrap: balance; }
+  p { margin: 0; max-width: 65ch; }
+  .contact { font-weight: 700; color: var(--sauge); user-select: all; }
+  a { color: var(--sauge); }
+  a:focus-visible { outline: 2px solid var(--sauge); outline-offset: 2px; }
+</style>
+
+</head>
+<body>
+<main>
+  <p><a href="#fr">Français</a> · <a href="#en">English</a></p>
+  <header id="fr">
+    <h1 class="marque">petit <span>tirage</span></h1>
+    <p class="maj">Politique de confidentialité · mise à jour le 23 octobre 2026</p>
+  </header>
+
+  <p class="promesse">Vos photos restent sur votre iPhone. Rien n'est envoyé.</p>
+
+  <p>Petit Tirage aide à choisir une photo pour chaque étape de la vie de votre enfant (naissance, chaque mois, premières fois) et à la préparer pour l'impression.</p>
+
+  <section>
+    <h2>Données collectées</h2>
+    <p>Aucune. L'app n'a pas de serveur, ne demande pas de compte, n'affiche pas de publicité et n'utilise aucun outil de mesure d'audience ni de suivi.</p>
+  </section>
+
+  <section>
+    <h2>Photos</h2>
+    <p>Avec votre accord, l'app lit votre photothèque uniquement sur votre appareil pour proposer les photos prises à la date de chaque étape. Le tri des photos (netteté, visages) est calculé sur l'appareil. L'app enregistre seulement une référence vers la photo choisie, jamais la photo elle-même. Les tirages préparés pour l'impression sont ajoutés à l'album « Petit Tirage – à imprimer » de votre photothèque ; vos photos d'origine ne sont jamais modifiées.</p>
+  </section>
+
+  <section>
+    <h2>Prénom et date de naissance</h2>
+    <p>Ils restent sur votre appareil et servent uniquement à calculer les étapes de l'album, les rappels et le widget. Si vous activez la synchronisation iCloud, ils sont stockés dans votre propre compte iCloud (base privée), auquel nous n'avons pas accès.</p>
+  </section>
+
+  <section>
+    <h2>Rappels</h2>
+    <p>Les rappels mensuels sont des notifications locales programmées sur l'appareil. Aucune information ne transite par un serveur.</p>
+  </section>
+
+  <section>
+    <h2>Achats</h2>
+    <p>Les achats sont traités par Apple. Nous ne recevons aucune information de paiement.</p>
+  </section>
+
+  <section>
+    <h2>Suppression</h2>
+    <p>Supprimer un album dans les Réglages de l'app efface ses choix de photos. Supprimer l'app efface toutes ses données de l'appareil. Les données synchronisées se gèrent depuis les réglages iCloud de votre iPhone.</p>
+  </section>
+
+  <section id="support">
+    <h2>Contact et assistance</h2>
+    <p>Une question, un souci avec l'app ou une borne photo : <span class="contact">grifas.apps@gmail.com</span></p>
+  </section>
+
+  <header id="en" lang="en">
+    <h1 class="marque">petit <span>tirage</span></h1>
+    <p class="maj">Privacy policy · updated December 25, 2026</p>
+  </header>
+
+  <p class="promesse" lang="en">Your photos stay on your iPhone. Nothing is uploaded.</p>
+
+  <p lang="en">Petit Tirage helps you choose one photo for each milestone in your child's life (birth, every month, firsts) and prepare it for printing.</p>
+
+  <section lang="en">
+    <h2>Data collected</h2>
+    <p>None. The app has no server, asks for no account, shows no ads and uses no analytics or tracking tools.</p>
+  </section>
+  <section lang="en">
+    <h2>Photos</h2>
+    <p>With your permission, the app reads your photo library only on your device, to suggest photos taken around each milestone. Photo sorting (sharpness, faces) runs on the device. The app only stores a reference to the chosen photo, never the photo itself. Prints are added to the “Petit Tirage – to print” album in your library; your original photos are never changed.</p>
+  </section>
+  <section lang="en">
+    <h2>First name and date of birth</h2>
+    <p>They stay on your device and are only used to work out the album's milestones, the reminders and the widget. If you turn on iCloud sync, they are stored in your own iCloud account (private database), which we cannot access.</p>
+  </section>
+  <section lang="en">
+    <h2>Reminders</h2>
+    <p>Monthly reminders are local notifications scheduled on the device. No information goes through a server.</p>
+  </section>
+  <section lang="en">
+    <h2>Purchases</h2>
+    <p>Purchases are handled by Apple. We receive no payment information.</p>
+  </section>
+  <section lang="en">
+    <h2>Deletion</h2>
+    <p>Deleting an album in the app's Settings erases its photo choices. Deleting the app erases all its data from the device. Synced data is managed in your iPhone's iCloud settings.</p>
+  </section>
+  <section lang="en" id="support-en">
+    <h2>Contact and support</h2>
+    <p>A question, or trouble with the app or a photo kiosk: <span class="contact">grifas.apps@gmail.com</span></p>
+  </section>
+</main>
+</body>
+</html>
